@@ -1,0 +1,42 @@
+[
+  {
+    "quality": false,
+    "track": {
+      "contentHint": "",
+      "settings": {
+        "aspectRatio": 1.7777777777777777,
+        "deviceId": "9xPX7ff995gkvXEGAKloJNF4hBTHIU8i1RT6m+omCE+FDNj9PwVka1auHOqBokmYSqk6bzUH/IdZ3PiecmIaHw==",
+        "frameRate": 30,
+        "height": 720,
+        "resizeMode": "none",
+        "width": 1280
+      }
+    },
+    "param_error": null,
+    "browser_kbps": 570.6,
+    "mediamtx_kbps": 615.4,
+    "frames": 253,
+    "target_bitrate": 596270,
+    "limitation": "bandwidth"
+  },
+  {
+    "quality": true,
+    "track": {
+      "contentHint": "text",
+      "settings": {
+        "aspectRatio": 1.7777777777777777,
+        "deviceId": "/TnY5MwCWHD2qeOCsf49bCPRN22ZHHrAsAv0JE2M7rf8+V0IJDG7/g7S1S8bYp/pVxuyBjpsnssuynJmJiX4vg==",
+        "frameRate": 30,
+        "height": 720,
+        "resizeMode": "none",
+        "width": 1280
+      }
+    },
+    "param_error": null,
+    "browser_kbps": 3390.9,
+    "mediamtx_kbps": 3465.1,
+    "frames": 239,
+    "target_bitrate": 6000000,
+    "limitation": "none"
+  }
+]

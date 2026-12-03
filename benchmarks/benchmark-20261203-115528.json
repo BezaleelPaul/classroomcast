@@ -1,0 +1,2367 @@
+{
+  "started": "2026-12-03T11:55:28",
+  "profiles": [
+    {
+      "base": "http://192.168.1.7:8090",
+      "profile": "low",
+      "ok": true,
+      "publish": {
+        "ok": true,
+        "log": "login 200\naudio track added\nwhip 201\n"
+      },
+      "webrtc_ready_seconds": 6.59,
+      "webrtc_state": {
+        "time": 1.4,
+        "width": 960,
+        "height": 540,
+        "badge": "WebRTC",
+        "overlay": false,
+        "error": null,
+        "mode": "webrtc"
+      },
+      "hls_ready_seconds": 10.68,
+      "hls_state": {
+        "time": 1.27,
+        "width": 960,
+        "height": 540,
+        "badge": "HLS",
+        "overlay": false,
+        "error": null,
+        "mode": "hls"
+      },
+      "samples": [
+        {
+          "state": "live",
+          "cpu": 66,
+          "mem": 55.9,
+          "program_kbps": 1362.7,
+          "fps": 25.99,
+          "webrtc": {
+            "fps": 24.218572617862677,
+            "bytes": 1197734,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.532930741649366,
+            "bytes": null,
+            "loss": null,
+            "latency": 2387.983777777777
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 4.8,
+              "rss_mb": 64.4
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 0,
+              "rss_mb": 119.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 0,
+              "rss_mb": 58.1
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 66,
+          "mem": 55.9,
+          "program_kbps": 1023.7,
+          "fps": 25.89,
+          "webrtc": {
+            "fps": 25.076623014871462,
+            "bytes": 1401907,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.009262689850626,
+            "bytes": null,
+            "loss": null,
+            "latency": 2387.8097777777775
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.4,
+              "rss_mb": 64.9
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 36.6,
+              "rss_mb": 119.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.7,
+              "rss_mb": 58.1
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 76.3,
+          "mem": 55.6,
+          "program_kbps": 1847.9,
+          "fps": 25.83,
+          "webrtc": {
+            "fps": 27.382970400366155,
+            "bytes": 1599696,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 2648.4267777777777
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.3,
+              "rss_mb": 66.1
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 37.2,
+              "rss_mb": 119.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.7,
+              "rss_mb": 58.1
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 76.3,
+          "mem": 55.6,
+          "program_kbps": 1371.6,
+          "fps": 25.69,
+          "webrtc": {
+            "fps": 25.118866062550588,
+            "bytes": 1786567,
+            "loss": 0,
+            "rtt": 4,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 31.169293792692326,
+            "bytes": null,
+            "loss": null,
+            "latency": 2035.645777777777
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 13.2,
+              "rss_mb": 66.3
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 61.3,
+              "rss_mb": 127.4
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 14.2,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 75.8,
+          "mem": 55.5,
+          "program_kbps": 1181.8,
+          "fps": 25.71,
+          "webrtc": {
+            "fps": 24.61654989595725,
+            "bytes": 1929126,
+            "loss": 0,
+            "rtt": 4,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.780785360380076,
+            "bytes": null,
+            "loss": null,
+            "latency": 2042.2367777777781
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9,
+              "rss_mb": 66.6
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 45.1,
+              "rss_mb": 127.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.4,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 75.8,
+          "mem": 55.5,
+          "program_kbps": 1352.8,
+          "fps": 25.66,
+          "webrtc": {
+            "fps": 24,
+            "bytes": 2077422,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": null,
+            "bytes": null,
+            "loss": null,
+            "latency": 2065.1897777777795
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.4,
+              "rss_mb": 68
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 43.2,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 75.8,
+          "mem": 55.5,
+          "program_kbps": 1045.9,
+          "fps": 25.62,
+          "webrtc": {
+            "fps": 25.527087075658432,
+            "bytes": 2230280,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.337837837802407,
+            "bytes": null,
+            "loss": null,
+            "latency": 2092.5034444444427
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.5,
+              "rss_mb": 68.2
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 36.8,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 69.7,
+          "mem": 55.6,
+          "program_kbps": 1790.5,
+          "fps": 25.58,
+          "webrtc": {
+            "fps": 24.539877300613494,
+            "bytes": 2446691,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.7077829515248,
+            "bytes": null,
+            "loss": null,
+            "latency": 2092.8924444444447
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.4,
+              "rss_mb": 68.7
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 44.8,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 69.7,
+          "mem": 55.6,
+          "program_kbps": 1371.2,
+          "fps": 25.55,
+          "webrtc": {
+            "fps": 25.926637219165194,
+            "bytes": 2605175,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.904214559386972,
+            "bytes": null,
+            "loss": null,
+            "latency": 2122.8811111111127
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.6,
+              "rss_mb": 68.8
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 44.1,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 69.7,
+          "mem": 55.6,
+          "program_kbps": 1405.8,
+          "fps": 25.48,
+          "webrtc": {
+            "fps": 26.990553306704623,
+            "bytes": 2763286,
+            "loss": 0,
+            "rtt": 1,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.651988029235675,
+            "bytes": null,
+            "loss": null,
+            "latency": 2123.725111111112
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.5,
+              "rss_mb": 69.9
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 42.9,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 70,
+          "mem": 55.6,
+          "program_kbps": 1023,
+          "fps": 25.46,
+          "webrtc": {
+            "fps": 24.686669198562882,
+            "bytes": 2894514,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.736345438911115,
+            "bytes": null,
+            "loss": null,
+            "latency": 2146.0667777777776
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.6,
+              "rss_mb": 69.9
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 40.2,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 70,
+          "mem": 55.6,
+          "program_kbps": 1304.9,
+          "fps": 25.44,
+          "webrtc": {
+            "fps": 25.773195876252004,
+            "bytes": 3040448,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.653897212178325,
+            "bytes": null,
+            "loss": null,
+            "latency": 2146.882777777778
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.6,
+              "rss_mb": 70
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 47.6,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 70,
+          "mem": 55.6,
+          "program_kbps": 1102.7,
+          "fps": 25.42,
+          "webrtc": {
+            "fps": 24.73363774744156,
+            "bytes": 3216373,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.805218388680977,
+            "bytes": null,
+            "loss": null,
+            "latency": 2064.7647777777765
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.4,
+              "rss_mb": 65.9
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 43.5,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 72.9,
+          "mem": 55.8,
+          "program_kbps": 1755.6,
+          "fps": 25.4,
+          "webrtc": {
+            "fps": 25.551684088269454,
+            "bytes": 3427174,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.148605395176276,
+            "bytes": null,
+            "loss": null,
+            "latency": 2064.942777777775
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 7.6,
+              "rss_mb": 65.9
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 46.6,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 72.9,
+          "mem": 55.8,
+          "program_kbps": 1398,
+          "fps": 25.38,
+          "webrtc": {
+            "fps": 24.866457911285785,
+            "bytes": 3588772,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 23.93225331372944,
+            "bytes": null,
+            "loss": null,
+            "latency": 2096.7774444444417
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.3,
+              "rss_mb": 63.8
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 42.6,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.6,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 72.9,
+          "mem": 55.8,
+          "program_kbps": 1434.7,
+          "fps": 25.37,
+          "webrtc": {
+            "fps": 24.804426636067618,
+            "bytes": 3745825,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 24.86610558527443,
+            "bytes": null,
+            "loss": null,
+            "latency": 2096.5154444444424
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 7.6,
+              "rss_mb": 63.8
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 39.7,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.7,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 68.3,
+          "mem": 55.9,
+          "program_kbps": 1071.2,
+          "fps": 25.36,
+          "webrtc": {
+            "fps": 24.96639139623315,
+            "bytes": 3871762,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 25.88438308901762,
+            "bytes": null,
+            "loss": null,
+            "latency": 2122.0721111111125
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.7,
+              "rss_mb": 64.1
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 44.3,
+              "rss_mb": 129.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 68.3,
+          "mem": 55.9,
+          "program_kbps": 1263.3,
+          "fps": 25.34,
+          "webrtc": {
+            "fps": 24.672320740169624,
+            "bytes": 4019850,
+            "loss": 0,
+            "rtt": 2,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": 21.331708060435126,
+            "bytes": null,
+            "loss": null,
+            "latency": 2122.7601111111094
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.6,
+              "rss_mb": 63.8
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 38.4,
+              "rss_mb": 131.8
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 4.8,
+              "rss_mb": 58.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 68.3,
+          "mem": 55.9,
+          "program_kbps": 1140.2,
+          "fps": 25.33,
+          "webrtc": {
+            "fps": 24.572346659244367,
+            "bytes": 4212401,
+            "loss": 0,
+            "rtt": 6,
+            "width": 960,
+            "height": 540
+          },
+          "hls": {
+            "fps": null,
+            "bytes": null,
+            "loss": null,
+            "latency": 4203.121111111111
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.4,
+              "rss_mb": 64.3
+            },
+            {
+              "name": "compositor",
+              "pid": 251702,
+              "cpu_percent": 45.3,
+              "rss_mb": 131.8
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 251775,
+              "cpu_percent": 5.7,
+              "rss_mb": 58.5
+            }
+          ]
+        }
+      ],
+      "avg_cpu": 71.3,
+      "avg_program_kbps": 1328.82,
+      "max_program_kbps": 1847.9,
+      "avg_fps": 25.55,
+      "peak_rss_mb": 131.8
+    },
+    {
+      "base": "http://192.168.1.7:8090",
+      "profile": "balanced",
+      "ok": true,
+      "publish": {
+        "ok": true,
+        "log": "login 200\naudio track added\nwhip 201\n"
+      },
+      "webrtc_ready_seconds": 6.63,
+      "webrtc_state": {
+        "time": 1.36,
+        "width": 1280,
+        "height": 720,
+        "badge": "WebRTC",
+        "overlay": false,
+        "error": null,
+        "mode": "webrtc"
+      },
+      "hls_ready_seconds": 10.71,
+      "hls_state": {
+        "time": 1.27,
+        "width": 1280,
+        "height": 720,
+        "badge": "HLS",
+        "overlay": false,
+        "error": null,
+        "mode": "hls"
+      },
+      "samples": [
+        {
+          "state": "live",
+          "cpu": 74.6,
+          "mem": 55.8,
+          "program_kbps": 2516.4,
+          "fps": 31.28,
+          "webrtc": {
+            "fps": 27.7080915116351,
+            "bytes": 2029761,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 20.662799014531195,
+            "bytes": null,
+            "loss": null,
+            "latency": 2553.4683333333332
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 6.3,
+              "rss_mb": 66.3
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 0,
+              "rss_mb": 142.9
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 0,
+              "rss_mb": 57.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.4,
+          "mem": 56.4,
+          "program_kbps": 2428.3,
+          "fps": 31.07,
+          "webrtc": {
+            "fps": 28.299217054955033,
+            "bytes": 2434913,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 29.999062529212146,
+            "bytes": null,
+            "loss": null,
+            "latency": 2148.124
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11.3,
+              "rss_mb": 68.2
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 71.5,
+              "rss_mb": 143.2
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.6,
+              "rss_mb": 57.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.4,
+          "mem": 56.4,
+          "program_kbps": 3265,
+          "fps": 30.97,
+          "webrtc": {
+            "fps": 29.462312791500242,
+            "bytes": 2810276,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 22.90775809417879,
+            "bytes": null,
+            "loss": null,
+            "latency": 2148.9919999999993
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11.1,
+              "rss_mb": 68.8
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 68.5,
+              "rss_mb": 143.2
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 4.6,
+              "rss_mb": 57.5
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.4,
+          "mem": 56.4,
+          "program_kbps": 2203.7,
+          "fps": 30.94,
+          "webrtc": {
+            "fps": 29.759047710600974,
+            "bytes": 3055865,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 33.50885591191958,
+            "bytes": null,
+            "loss": null,
+            "latency": 2070.2119999999995
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11.3,
+              "rss_mb": 69.9
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 81.9,
+              "rss_mb": 142.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 15,
+              "rss_mb": 57.7
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.3,
+          "mem": 56.5,
+          "program_kbps": 2575.9,
+          "fps": 30.87,
+          "webrtc": {
+            "fps": 30.165912518813812,
+            "bytes": 3270120,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 21.872265966754156,
+            "bytes": null,
+            "loss": null,
+            "latency": 2071.997
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.4,
+              "rss_mb": 70.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 58.9,
+              "rss_mb": 147.6
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 4.7,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.3,
+          "mem": 56.5,
+          "program_kbps": 1483.7,
+          "fps": 30.81,
+          "webrtc": {
+            "fps": 31,
+            "bytes": 3487638,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 38.20074491447147,
+            "bytes": null,
+            "loss": null,
+            "latency": 2176.0556666666666
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.8,
+              "rss_mb": 71
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 62,
+              "rss_mb": 147.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.3,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 81.3,
+          "mem": 56.5,
+          "program_kbps": 1567,
+          "fps": 30.76,
+          "webrtc": {
+            "fps": 31.312268716241253,
+            "bytes": 3735993,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 28.61078732639052,
+            "bytes": null,
+            "loss": null,
+            "latency": 2161.0896666666654
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.6,
+              "rss_mb": 71
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 56.7,
+              "rss_mb": 147.9
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 4.8,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 74.3,
+          "mem": 56.9,
+          "program_kbps": 2147,
+          "fps": 30.71,
+          "webrtc": {
+            "fps": 31.035455656786667,
+            "bytes": 4073135,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 29.96535256114304,
+            "bytes": null,
+            "loss": null,
+            "latency": 2161.0536666666676
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.4,
+              "rss_mb": 72.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 60.9,
+              "rss_mb": 147.9
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.6,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 74.3,
+          "mem": 56.9,
+          "program_kbps": 2014.6,
+          "fps": 30.67,
+          "webrtc": {
+            "fps": 31.244420639296262,
+            "bytes": 4329901,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.346304891150677,
+            "bytes": null,
+            "loss": null,
+            "latency": 2187.9473333333335
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11,
+              "rss_mb": 72.9
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 65.1,
+              "rss_mb": 149.4
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 4.6,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79.2,
+          "mem": 57.1,
+          "program_kbps": 1812.3,
+          "fps": 30.64,
+          "webrtc": {
+            "fps": 30.927835051546392,
+            "bytes": 4560283,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 29.787234042553195,
+            "bytes": null,
+            "loss": null,
+            "latency": 2187.212333333333
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.9,
+              "rss_mb": 73.9
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 65.8,
+              "rss_mb": 149.4
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.3,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79.2,
+          "mem": 57.1,
+          "program_kbps": 1479.9,
+          "fps": 30.59,
+          "webrtc": {
+            "fps": 30.194376297287246,
+            "bytes": 4743925,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.340381150952478,
+            "bytes": null,
+            "loss": null,
+            "latency": 2209.631999999999
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.3,
+              "rss_mb": 74.4
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 68.1,
+              "rss_mb": 152
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.5,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79.2,
+          "mem": 57.1,
+          "program_kbps": 1572.1,
+          "fps": 30.56,
+          "webrtc": {
+            "fps": 30.21148036266527,
+            "bytes": 4927510,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 29.97377294862808,
+            "bytes": null,
+            "loss": null,
+            "latency": 2210.3040000000005
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 12.3,
+              "rss_mb": 75.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 66,
+              "rss_mb": 152
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 4.7,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 80.7,
+          "mem": 57.2,
+          "program_kbps": 2115.9,
+          "fps": 30.54,
+          "webrtc": {
+            "fps": 31.029619181946405,
+            "bytes": 5238707,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.251465305435957,
+            "bytes": null,
+            "loss": null,
+            "latency": 2232.0726666666637
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.3,
+              "rss_mb": 75.2
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 67.4,
+              "rss_mb": 152.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.6,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 80.7,
+          "mem": 57.2,
+          "program_kbps": 2679.9,
+          "fps": 30.52,
+          "webrtc": {
+            "fps": 29.581192588926925,
+            "bytes": 5551007,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.217566478736963,
+            "bytes": null,
+            "loss": null,
+            "latency": 2231.7896666666643
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.4,
+              "rss_mb": 76.2
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 60.8,
+              "rss_mb": 152.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.7,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 80.7,
+          "mem": 57.2,
+          "program_kbps": 1965.7,
+          "fps": 30.49,
+          "webrtc": {
+            "fps": 30.835357877161133,
+            "bytes": 5776559,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.30590017977021,
+            "bytes": null,
+            "loss": null,
+            "latency": 2157.9936666666663
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 12,
+              "rss_mb": 77.7
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 65.4,
+              "rss_mb": 152.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.5,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79,
+          "mem": 57.6,
+          "program_kbps": 1918.9,
+          "fps": 30.47,
+          "webrtc": {
+            "fps": 30.285822449323177,
+            "bytes": 5990612,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 29.10524833365269,
+            "bytes": null,
+            "loss": null,
+            "latency": 2157.462666666664
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.5,
+              "rss_mb": 78.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 57.7,
+              "rss_mb": 152.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.7,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79,
+          "mem": 57.6,
+          "program_kbps": 1447.6,
+          "fps": 30.46,
+          "webrtc": {
+            "fps": 30.606566499637157,
+            "bytes": 6169348,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 30.217013093997775,
+            "bytes": null,
+            "loss": null,
+            "latency": 2184.8023333333335
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.4,
+              "rss_mb": 78.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 60.9,
+              "rss_mb": 152.1
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.6,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 79,
+          "mem": 57.6,
+          "program_kbps": 1492.2,
+          "fps": 30.43,
+          "webrtc": {
+            "fps": 29.924120978850933,
+            "bytes": 6430956,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": 22.5,
+            "bytes": null,
+            "loss": null,
+            "latency": 2177.0623333333356
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11.9,
+              "rss_mb": 71.7
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 56.5,
+              "rss_mb": 152.2
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 5.5,
+              "rss_mb": 57.8
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 80.4,
+          "mem": 57.3,
+          "program_kbps": 2226,
+          "fps": 30.41,
+          "webrtc": {
+            "fps": 29.561200923787528,
+            "bytes": 6788485,
+            "loss": 0,
+            "rtt": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "hls": {
+            "fps": null,
+            "bytes": null,
+            "loss": null,
+            "latency": 4294.948888888889
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 12,
+              "rss_mb": 71.7
+            },
+            {
+              "name": "compositor",
+              "pid": 252122,
+              "cpu_percent": 67.5,
+              "rss_mb": 152.2
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252163,
+              "cpu_percent": 6.5,
+              "rss_mb": 57.8
+            }
+          ]
+        }
+      ],
+      "avg_cpu": 79.39,
+      "avg_program_kbps": 2048.01,
+      "max_program_kbps": 3265,
+      "avg_fps": 30.69,
+      "peak_rss_mb": 152.2
+    },
+    {
+      "base": "http://192.168.1.7:8090",
+      "profile": "high",
+      "ok": true,
+      "publish": {
+        "ok": true,
+        "log": "login 200\naudio track added\nwhip 201\n"
+      },
+      "webrtc_ready_seconds": 9.15,
+      "webrtc_state": {
+        "time": 1.32,
+        "width": 1920,
+        "height": 1080,
+        "badge": "WebRTC",
+        "overlay": false,
+        "error": null,
+        "mode": "webrtc"
+      },
+      "hls_ready_seconds": 11.23,
+      "hls_state": {
+        "time": 1.07,
+        "width": 1920,
+        "height": 1080,
+        "badge": "HLS",
+        "overlay": false,
+        "error": null,
+        "mode": "hls"
+      },
+      "samples": [
+        {
+          "state": "live",
+          "cpu": 90.6,
+          "mem": 58.2,
+          "program_kbps": 1780.2,
+          "fps": 30.06,
+          "webrtc": {
+            "fps": 26.527905315743773,
+            "bytes": 2759033,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 19.506597819850832,
+            "bytes": null,
+            "loss": null,
+            "latency": 2057.246333333334
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 6.8,
+              "rss_mb": 75.6
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 0,
+              "rss_mb": 212.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 0,
+              "rss_mb": 58
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 90.6,
+          "mem": 58.2,
+          "program_kbps": 3458.7,
+          "fps": 29.53,
+          "webrtc": {
+            "fps": 24.379991593106347,
+            "bytes": 3281762,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 33.62474781434927,
+            "bytes": null,
+            "loss": null,
+            "latency": 2244.393666666667
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 12.2,
+              "rss_mb": 76.5
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 112.9,
+              "rss_mb": 212.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 5.3,
+              "rss_mb": 58
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.6,
+          "mem": 58.6,
+          "program_kbps": 3460.5,
+          "fps": 28.93,
+          "webrtc": {
+            "fps": 24.08563782337199,
+            "bytes": 3717199,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 15.027908973784465,
+            "bytes": null,
+            "loss": null,
+            "latency": 2241.1426666666666
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.6,
+              "rss_mb": 76.5
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 110.7,
+              "rss_mb": 212.9
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 2.6,
+              "rss_mb": 58.3
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.6,
+          "mem": 58.6,
+          "program_kbps": 2938.5,
+          "fps": 28.54,
+          "webrtc": {
+            "fps": 26.327336551291054,
+            "bytes": 4105765,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 17.299541562126308,
+            "bytes": null,
+            "loss": null,
+            "latency": 2255.6713333333328
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 13,
+              "rss_mb": 79.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 131,
+              "rss_mb": 212.3
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 11.3,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.8,
+          "mem": 58.6,
+          "program_kbps": 2317.8,
+          "fps": 28.23,
+          "webrtc": {
+            "fps": 23.31002330993335,
+            "bytes": 4460548,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 30.117890026637227,
+            "bytes": null,
+            "loss": null,
+            "latency": 2256.2013333333334
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 7.9,
+              "rss_mb": 79.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 114.3,
+              "rss_mb": 212.6
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 5.3,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.8,
+          "mem": 58.6,
+          "program_kbps": 2745.8,
+          "fps": 28.28,
+          "webrtc": {
+            "fps": 25.320876626277364,
+            "bytes": 4770581,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 2517.631333333334
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 11.9,
+              "rss_mb": 81.3
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 132.2,
+              "rss_mb": 215.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 6.8,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.8,
+          "mem": 58.6,
+          "program_kbps": 2622.1,
+          "fps": 28.62,
+          "webrtc": {
+            "fps": 24.611057396437246,
+            "bytes": 5305121,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 2517.631333333334
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.1,
+              "rss_mb": 81.3
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 137.4,
+              "rss_mb": 215.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 7.3,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.7,
+          "mem": 58.8,
+          "program_kbps": 3960.5,
+          "fps": 28.44,
+          "webrtc": {
+            "fps": 24.8970602316276,
+            "bytes": 5752496,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 56.99754472122495,
+            "bytes": null,
+            "loss": null,
+            "latency": 3299.1373333333336
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 9.3,
+              "rss_mb": 81.4
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 106.8,
+              "rss_mb": 215.5
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 5.1,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 97.7,
+          "mem": 58.8,
+          "program_kbps": 3102.3,
+          "fps": 28.22,
+          "webrtc": {
+            "fps": 25.01725327821932,
+            "bytes": 6162161,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 30.037761757753415,
+            "bytes": null,
+            "loss": null,
+            "latency": 3298.4583333333326
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.5,
+              "rss_mb": 85.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 121.6,
+              "rss_mb": 215.6
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 6.1,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 98.7,
+          "mem": 58.9,
+          "program_kbps": 2218.9,
+          "fps": 28.01,
+          "webrtc": {
+            "fps": 26.25338753377595,
+            "bytes": 6464454,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 29.55665024630542,
+            "bytes": null,
+            "loss": null,
+            "latency": 2397.9309999999996
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.5,
+              "rss_mb": 86.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 107.2,
+              "rss_mb": 215.6
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 3.4,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 98.7,
+          "mem": 58.9,
+          "program_kbps": 1750.1,
+          "fps": 27.37,
+          "webrtc": {
+            "fps": 26.686999618681345,
+            "bytes": 6732486,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 29.64771538200938,
+            "bytes": null,
+            "loss": null,
+            "latency": 2401.8230000000003
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 8.4,
+              "rss_mb": 86.1
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 95.5,
+              "rss_mb": 215.7
+            },
+            {
+              "name": "aac_bridge",
+              "pid": 252573,
+              "cpu_percent": 5.1,
+              "rss_mb": 58.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 98.7,
+          "mem": 58.9,
+          "program_kbps": 2134.8,
+          "fps": 27.14,
+          "webrtc": {
+            "fps": 25.22616562295612,
+            "bytes": 6999723,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 30.866843865096474,
+            "bytes": null,
+            "loss": null,
+            "latency": 2339.937000000001
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 10.6,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252530,
+              "cpu_percent": 107.9,
+              "rss_mb": 215.7
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 98.7,
+          "mem": 58.9,
+          "program_kbps": 2134.8,
+          "fps": 27.07,
+          "webrtc": {
+            "fps": 21.56140508486917,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 28.964518465088876,
+            "bytes": null,
+            "loss": null,
+            "latency": 2337.1270000000004
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 6.1,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 0,
+              "rss_mb": 42.7
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 93.6,
+          "mem": 56.6,
+          "program_kbps": 0,
+          "fps": 27.07,
+          "webrtc": {
+            "fps": 0,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 2.888781896966779,
+            "bytes": null,
+            "loss": null,
+            "latency": 2588.5099999999993
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 6.6,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 6.6,
+              "rss_mb": 57.4
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 93.6,
+          "mem": 56.6,
+          "program_kbps": 0,
+          "fps": 27.07,
+          "webrtc": {
+            "fps": 0,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 2588.5099999999993
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 5.8,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 5.8,
+              "rss_mb": 66
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 93.6,
+          "mem": 56.6,
+          "program_kbps": 0,
+          "fps": 27.07,
+          "webrtc": {
+            "fps": 0,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 2588.5099999999993
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 5.7,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 61.5,
+              "rss_mb": 134
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 65.8,
+          "mem": 57.6,
+          "program_kbps": 0,
+          "fps": 33.98,
+          "webrtc": {
+            "fps": 0,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": null,
+            "bytes": null,
+            "loss": null,
+            "latency": 0
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 6.2,
+              "rss_mb": 82
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 102.4,
+              "rss_mb": 156.1
+            }
+          ]
+        },
+        {
+          "state": "live",
+          "cpu": 65.8,
+          "mem": 57.6,
+          "program_kbps": 3676.9,
+          "fps": 32.98,
+          "webrtc": {
+            "fps": null,
+            "bytes": 7190385,
+            "loss": 0,
+            "rtt": 3,
+            "width": 1920,
+            "height": 1080
+          },
+          "hls": {
+            "fps": 0,
+            "bytes": null,
+            "loss": null,
+            "latency": 0
+          },
+          "processes": [
+            {
+              "name": "mediamtx",
+              "pid": 250626,
+              "cpu_percent": 7.7,
+              "rss_mb": 77
+            },
+            {
+              "name": "compositor",
+              "pid": 252693,
+              "cpu_percent": 57.4,
+              "rss_mb": 156.5
+            }
+          ]
+        }
+      ],
+      "avg_cpu": 92.91,
+      "avg_program_kbps": 2127.88,
+      "max_program_kbps": 3960.5,
+      "avg_fps": 28.7,
+      "peak_rss_mb": 215.7
+    }
+  ]
+}

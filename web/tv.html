@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ClassroomCast · TV</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="wrap-tv">
+    <div class="tv-stage" id="stage">
+      <video id="tv-video" autoplay muted playsinline></video>
+      <span class="badge tv-badge" id="tv-badge">starting</span>
+
+      <div class="tv-overlay" id="tv-overlay">
+        <div class="big-dot"></div>
+        <h1 id="tv-title">ClassroomCast</h1>
+        <p id="tv-message">Connecting to the classroom laptop…</p>
+        <div class="row" style="justify-content:center">
+          <button class="primary big" id="tv-start">Start watching</button>
+        </div>
+        <p class="hint" id="tv-hint"></p>
+        <form id="pin-form" class="card hidden" style="width:min(360px,90vw)">
+          <h2>Viewer PIN</h2>
+          <input id="pin-input" inputmode="numeric" maxlength="8" placeholder="••••••" autocomplete="one-time-code">
+          <button class="primary" type="submit" style="margin-top:10px">Unlock</button>
+        </form>
+      </div>
+
+      <div class="tv-controls" id="tv-controls">
+        <button id="tv-sound">Sound on</button>
+        <button id="tv-reload">Reconnect</button>
+        <button id="tv-full">Fullscreen</button>
+      </div>
+    </div>
+  </div>
+  <script src="/static/hls.min.js"></script>
+  <script src="/static/common.js"></script>
+  <script src="/static/tv.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+# ClassroomCast runtime configuration.
+# Everything here is local. No value is fetched from the internet at runtime.
+
+[server]
+bind = "0.0.0.0"
+http_port = 8090          # TV viewer, plain HTTP
+https_port = 8443         # teacher portal + dashboard, HTTPS
+hostname = "classroomcast.local"
+viewer_requires_pin = false
+session_auto_stop_minutes = 0
+auth_ttl_hours = 12
+allowed_networks = ["127.0.0.0/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+
+[stream]
+engine = "ffmpeg"         # ffmpeg is the supported compositor; OBS stays optional/manual
+profile = "balanced"
+auto_quality = true
+encoder = "auto"           # auto (x264) | vaapi | x264
+composition = "pip"       # pip | screen | camera
+pip_height = 200
+pip_margin = 16
+pip_border = 4
+background = "0x0b0f14"
+audio_source = "auto"     # auto | camera | screen | mix | silent
+audio_kbps = 64
+audio_channels = 1
+keyint_seconds = 2
+vaapi_device = "/dev/dri/renderD128"
+x264_preset = "veryfast"
+scaler = "lanczos"        # lanczos | bicubic | bilinear
+source_max_kbps = 6000     # browser screen ceiling before FFmpeg re-encodes
+hls_audio_kbps = 96
+reconnect_delay_seconds = 2
+
+[camera]
+# Leave empty to let the phone push to MediaMTX (recommended: Larix Broadcaster).
+# Set an rtsp:// URL to make this laptop pull the stream instead.
+source = ""
+transport = "tcp"
+publish_user = "camera"
+publish_password = ""     # empty means generate var/camera_password.txt
+path = "camera"
+
+[mediamtx]
+rtsp_port = 8554
+rtmp_port = 1935
+hls_port = 8888
+webrtc_port = 8889
+api_port = 9997
+srt_port = 8890
+webrtc_udp_port = 8189
+hls_variant = "mpegts"   # widest old-TV compatibility (H.264 in MPEG-TS)
+hls_segment_seconds = 1
+screen_path = "teacher_screen"
+teacher_cam_path = "teacher_cam"
+camera_path = "camera"
+live_path = "live"
+hls_path = "live_hls"
+
+[paths]
+var = "var"
+mediamtx_binary = "bin/mediamtx"
+ffmpeg = "ffmpeg"
+
+[profiles.low]
+width = 960
+height = 540
+fps = 25
+bitrate_kbps = 1200
+audio_kbps = 48
+
+[profiles.balanced]
+width = 1280
+height = 720
+fps = 30
+bitrate_kbps = 2800
+audio_kbps = 64
+
+[profiles.high]
+width = 1920
+height = 1080
+fps = 30
+bitrate_kbps = 5000
+audio_kbps = 96

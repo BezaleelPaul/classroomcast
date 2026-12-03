@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · ClassroomCast</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> ClassroomCast</div>
+    <div class="spacer"></div>
+    <a href="/">Home</a>
+  </header>
+  <main class="wrap login-shell">
+    <form class="card login-card" id="login-form">
+      <h1>Classroom PIN</h1>
+      <p class="muted">Enter the six-digit PIN shown on the classroom laptop. It is stored only on this machine.</p>
+      <label for="pin">PIN</label>
+      <input id="pin" name="pin" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="8" placeholder="••••••" required autofocus>
+      <div class="row" style="margin-top:14px">
+        <button class="primary big" type="submit" id="submit">Sign in</button>
+        <a class="btn" href="/tv" id="tv-link">Open TV view</a>
+      </div>
+      <p class="hint" id="hint" style="margin-top:14px"></p>
+    </form>
+  </main>
+  <script src="/static/common.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const requested = params.get("next") || "/dashboard";
+    const next = requested.startsWith("/") && !requested.startsWith("//") ? requested : "/dashboard";
+    const viewer = params.get("viewer") === "1";
+    if (viewer) {
+      CC.$("#tv-link").classList.add("hidden");
+      CC.$("#hint").textContent = "The teacher enabled a PIN for TV viewers.";
+    }
+    CC.$("#login-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const button = CC.$("#submit");
+      button.disabled = true;
+      try {
+        await CC.api("/api/login", { method: "POST", body: { pin: CC.$("#pin").value.trim(), scope: viewer ? "viewer" : "admin" } });
+        location.href = viewer ? "/tv" : next;
+      } catch (err) {
+        CC.$("#hint").textContent = err.message;
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

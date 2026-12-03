@@ -1,0 +1,16 @@
+[Unit]
+Description=Publish classroomcast.local over mDNS (Avahi)
+After=avahi-daemon.service network-online.target
+Requires=avahi-daemon.service
+PartOf=classroomcast.service
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__ROOT__
+ExecStart=/bin/bash __ROOT__/scripts/mdns-publish.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

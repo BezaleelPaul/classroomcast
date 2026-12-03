@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher · ClassroomCast</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> ClassroomCast</div>
+    <span class="pill" id="state-pill"><span class="dot"></span> <span id="state-text">checking…</span></span>
+    <div class="spacer"></div>
+    <a class="btn ghost" href="/dashboard">Dashboard</a>
+    <a class="btn ghost" href="/tv" target="_blank" rel="noopener">TV view</a>
+  </header>
+
+  <main class="wrap grid" style="gap:18px">
+    <section class="grid cols-2">
+      <div class="card">
+        <div class="row between">
+          <h2>Class</h2>
+          <span class="pill" id="uptime-pill"><span class="dot"></span> <span id="uptime">idle</span></span>
+        </div>
+        <div class="row" style="margin-bottom:14px">
+          <button class="primary big" id="btn-live">Go live</button>
+          <button class="danger" id="btn-stop" disabled>Stop class</button>
+          <button id="btn-restart" disabled>Restart stream</button>
+        </div>
+        <p class="hint" id="class-hint">Press <strong>Go live</strong> and allow screen sharing. The phone camera joins automatically once it starts publishing.</p>
+        <div class="video-shell" style="margin-top:12px">
+          <video id="local-video" autoplay muted playsinline></video>
+          <div class="overlay" id="local-overlay">
+            <div class="big-dot"></div>
+            <div>Your shared screen appears here</div>
+            <div class="hint">Nothing is recorded or uploaded</div>
+          </div>
+          <span class="badge" id="share-badge">not sharing</span>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button id="btn-share">Share screen only</button>
+          <button id="btn-unshare" disabled>Stop sharing</button>
+        </div>
+      </div>
+
+      <div class="grid" style="align-content:start">
+        <div class="card">
+          <h2>Program status</h2>
+          <div class="grid cols-2" style="gap:10px">
+            <div class="card tight" style="box-shadow:none">
+              <div class="muted">Screen input</div>
+              <div class="stat" id="src-screen">—</div>
+            </div>
+            <div class="card tight" style="box-shadow:none">
+              <div class="muted">Phone camera</div>
+              <div class="stat" id="src-camera">—</div>
+            </div>
+            <div class="card tight" style="box-shadow:none">
+              <div class="muted">WebRTC output</div>
+              <div class="stat" id="src-live">—</div>
+            </div>
+            <div class="card tight" style="box-shadow:none">
+              <div class="muted">TV / HLS output</div>
+              <div class="stat" id="src-hls">—</div>
+            </div>
+          </div>
+          <dl class="kv" style="margin-top:14px">
+            <dt>Profile</dt><dd id="program-profile">—</dd>
+            <dt>Encoder</dt><dd id="program-encoder">—</dd>
+            <dt>Frames</dt><dd id="program-fps">—</dd>
+            <dt>Bitrate</dt><dd id="program-bitrate">—</dd>
+            <dt>Viewers</dt><dd id="viewer-count">0</dd>
+          </dl>
+          <p class="hint" id="program-error" style="margin-top:10px"></p>
+        </div>
+
+        <div class="card">
+          <h2>Quality</h2>
+          <label for="profile-select">Preferred profile (ceiling)</label>
+          <select id="profile-select">
+            <option value="low">Low · 540p · about 1.2 Mbps</option>
+            <option value="balanced">Balanced · 720p · about 2.8 Mbps</option>
+            <option value="high">High · 1080p · about 5 Mbps</option>
+          </select>
+          <label class="switch"><input type="checkbox" id="auto-quality"> Adapt automatically when Wi-Fi struggles</label>
+          <label for="composition-select">Composition</label>
+          <select id="composition-select">
+            <option value="pip">Screen with camera picture-in-picture</option>
+            <option value="screen">Screen only</option>
+            <option value="camera">Camera only</option>
+          </select>
+          <label for="audio-select">Audio source</label>
+          <select id="audio-select">
+            <option value="auto">Automatic (camera first)</option>
+            <option value="camera">Phone microphone</option>
+            <option value="screen">Shared screen audio</option>
+            <option value="mix">Mix both</option>
+            <option value="silent">Silent</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2">
+      <div class="card">
+        <h2>Phone camera</h2>
+        <p class="hint">Install <strong>Larix Broadcaster</strong> (free) on the OPPO phone and add this RTSP URL. Keep the hotspot/local Wi-Fi connected; mobile data is not needed.</p>
+        <label>RTSP ingest URL</label>
+        <div class="copy-group">
+          <input id="camera-url" readonly>
+          <button id="camera-copy">Copy</button>
+        </div>
+        <label>Password</label>
+        <div class="copy-group">
+          <input id="camera-pass" type="password" readonly>
+          <button id="camera-reveal">Show</button>
+          <button id="camera-copy-pass">Copy</button>
+        </div>
+        <p class="hint" id="camera-mode"></p>
+        <label>SRT URL (alternative for Larix)</label>
+        <div class="copy-group">
+          <input id="camera-srt" readonly>
+          <button id="camera-copy-srt">Copy</button>
+        </div>
+        <details style="margin-top:12px">
+          <summary class="muted">Or pull from another camera URL</summary>
+          <label for="pull-source">Camera source URL</label>
+          <div class="copy-group">
+            <input id="pull-source" placeholder="rtsp://192.168.43.22:8080/video">
+            <button id="btn-pull">Apply</button>
+            <button id="btn-test-pull">Test</button>
+          </div>
+          <p class="hint" id="pull-result"></p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h2>Tell students where to watch</h2>
+        <p class="hint">Open this address on each TV. It works over plain HTTP so old TV browsers do not reject the certificate.</p>
+        <div class="copy-group">
+          <input id="viewer-url" readonly>
+          <button id="viewer-copy">Copy</button>
+        </div>
+        <div class="row" style="margin-top:14px">
+          <a class="btn" id="viewer-open" href="/tv" target="_blank" rel="noopener">Preview TV page</a>
+          <button id="btn-diagnostics">Run diagnostics</button>
+        </div>
+        <div id="diagnostics" class="grid" style="gap:8px;margin-top:12px"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/common.js"></script>
+  <script src="/static/teacher.js"></script>
+</body>
+</html>

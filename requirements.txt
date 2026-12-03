@@ -1,0 +1,7 @@
+# ClassroomCast runtime dependencies (Python 3.11+).
+# Install once with:  python3 -m pip install --user -r requirements.txt
+# The classroom itself never needs the network after this step.
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+httpx>=0.27,<1.0
+psutil>=5.9,<8.0

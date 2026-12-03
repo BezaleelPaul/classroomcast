@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · ClassroomCast</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> ClassroomCast</div>
+    <span class="pill" id="state-pill"><span class="dot"></span> <span id="state-text">loading…</span></span>
+    <div class="spacer"></div>
+    <a class="btn ghost" href="/teacher">Teacher portal</a>
+    <a class="btn ghost" href="/tv" target="_blank" rel="noopener">TV view</a>
+    <a class="btn ghost" href="/" id="ca-link" title="Download the local CA">CA</a>
+    <button class="ghost" id="logout">Sign out</button>
+  </header>
+
+  <main class="wrap grid" style="gap:18px">
+    <section class="grid cols-3">
+      <div class="card tight"><div class="muted">Session</div><div class="stat" id="stat-state">—</div><div class="hint" id="stat-uptime">—</div></div>
+      <div class="card tight"><div class="muted">TV viewers</div><div class="stat" id="stat-viewers">0</div><div class="hint" id="stat-modes">—</div></div>
+      <div class="card tight"><div class="muted">Encoding</div><div class="stat" id="stat-profile">—</div><div class="hint" id="stat-encoder">—</div></div>
+      <div class="card tight"><div class="muted">CPU</div><div class="stat" id="stat-cpu">—</div><div class="hint" id="stat-mem">—</div></div>
+    </section>
+
+    <section class="grid cols-2">
+      <div class="card">
+        <div class="row between"><h2>Program preview</h2><span class="badge" id="preview-badge">idle</span></div>
+        <div class="video-shell">
+          <video id="preview-video" autoplay muted playsinline></video>
+          <div class="overlay" id="preview-overlay">
+            <div class="big-dot"></div>
+            <div>No program yet</div>
+            <div class="hint">Start a class from the teacher portal</div>
+          </div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button class="primary" id="btn-start">Start class</button>
+          <button class="danger" id="btn-stop" disabled>Stop class</button>
+          <button id="btn-restart">Restart pipeline</button>
+        </div>
+        <p class="hint" id="preview-hint"></p>
+      </div>
+
+      <div class="grid" style="align-content:start;gap:16px">
+        <div class="card">
+          <h2>Quality</h2>
+          <label for="profile-select">Preferred profile (ceiling)</label>
+          <select id="profile-select">
+            <option value="low">Low · 540p · about 1.2 Mbps</option>
+            <option value="balanced">Balanced · 720p · about 2.8 Mbps</option>
+            <option value="high">High · 1080p · about 5 Mbps</option>
+          </select>
+          <label class="switch"><input type="checkbox" id="auto-quality"> Adaptive quality</label>
+          <label for="composition-select">Composition</label>
+          <select id="composition-select">
+            <option value="pip">Screen + camera PiP</option>
+            <option value="screen">Screen only</option>
+            <option value="camera">Camera only</option>
+          </select>
+          <label for="audio-select">Audio</label>
+          <select id="audio-select">
+            <option value="auto">Automatic (camera first)</option>
+            <option value="camera">Phone microphone</option>
+            <option value="screen">Screen audio</option>
+            <option value="mix">Mix both</option>
+            <option value="silent">Silent</option>
+          </select>
+        </div>
+        <div class="card">
+          <h2>Sources</h2>
+          <table>
+            <thead><tr><th>Input</th><th>State</th><th>Audio</th><th class="num">Readers</th></tr></thead>
+            <tbody id="sources-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2">
+      <div class="card">
+        <h2>Camera ingest</h2>
+        <p class="hint">Free app on the phone: <strong>Larix Broadcaster</strong>. Use this URL as an RTSP/SRT-free RTSP publish target.</p>
+        <label>RTSP URL</label>
+        <div class="copy-group"><input id="camera-url" readonly><button data-copy="camera-url">Copy</button></div>
+        <label>Password</label>
+        <div class="copy-group"><input id="camera-pass" type="password" readonly><button id="camera-reveal">Show</button><button data-copy="camera-pass">Copy</button></div>
+        <p class="hint" id="camera-mode"></p>
+        <label>SRT URL (alternative)</label>
+        <div class="copy-group"><input id="camera-srt" readonly><button data-copy="camera-srt">Copy</button></div>
+        <label for="pull-source">Pull source (optional)</label>
+        <div class="copy-group"><input id="pull-source" placeholder="rtsp://camera-ip:port/path"><button id="btn-pull">Apply</button><button id="btn-test">Test</button></div>
+        <p class="hint" id="pull-result"></p>
+      </div>
+
+      <div class="card">
+        <h2>Security</h2>
+        <label for="pin-display">Admin PIN</label>
+        <div class="copy-group"><input id="pin-display" readonly><button data-copy="pin-display">Copy</button><button id="btn-rotate">Rotate</button></div>
+        <label for="viewer-pin-display">Viewer PIN (TVs)</label>
+        <div class="copy-group"><input id="viewer-pin-display" readonly><button data-copy="viewer-pin-display">Copy</button><button id="btn-rotate-viewer">Rotate</button></div>
+        <label class="switch"><input type="checkbox" id="viewer-pin"> Require PIN for TV viewers</label>
+        <div class="row" style="margin-top:12px">
+          <button id="btn-certs">Regenerate certificates</button>
+          <a class="btn" href="/ca.crt">Download CA</a>
+        </div>
+        <dl class="kv" style="margin-top:12px">
+          <dt>CA fingerprint</dt><dd id="ca-fingerprint" class="mono" style="word-break:break-all">—</dd>
+          <dt>Certificate expiry</dt><dd id="ca-expiry">—</dd>
+        </dl>
+        <p class="hint">The CA private key never leaves this laptop.</p>
+      </div>
+    </section>
+
+    <section class="grid cols-2">
+      <div class="card">
+        <h2>Viewers</h2>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Device</th><th>Mode</th><th class="num">RTT</th><th class="num">Loss</th><th class="num">Bitrate</th><th class="num">FPS</th></tr></thead>
+            <tbody id="viewers-body"><tr><td colspan="6" class="muted">No viewers yet</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Events</h2>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Time</th><th>Level</th><th>Message</th></tr></thead>
+            <tbody id="events-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2">
+      <div class="card">
+        <div class="row between"><h2>Diagnostics</h2><button id="btn-diagnostics">Run</button></div>
+        <div id="checks" class="grid" style="gap:0"></div>
+        <div id="ports" class="grid cols-2" style="gap:8px;margin-top:12px"></div>
+        <dl class="kv" style="margin-top:12px">
+          <dt>LAN</dt><dd id="diag-lan">—</dd>
+          <dt>Wi-Fi signal</dt><dd id="diag-wifi">—</dd>
+          <dt>Firewall</dt><dd id="diag-firewall">—</dd>
+          <dt>Avahi / mDNS</dt><dd id="diag-avahi">—</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <div class="row between">
+          <h2>Processes &amp; logs</h2>
+          <select id="log-select" style="width:auto">
+            <option value="classroomcast.log">controller</option>
+            <option value="mediamtx.log">MediaMTX</option>
+            <option value="compositor.log">FFmpeg compositor</option>
+            <option value="aac_bridge.log">AAC bridge</option>
+          </select>
+        </div>
+        <dl class="kv" id="processes" style="margin-bottom:10px"><dt>No processes</dt><dd></dd></dl>
+        <pre id="log-output" class="mono scroll" style="margin:0;font-size:0.78rem;white-space:pre-wrap;min-height:180px"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/common.js"></script>
+  <script src="/static/dashboard.js"></script>
+</body>
+</html>

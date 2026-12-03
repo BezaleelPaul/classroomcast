@@ -1,0 +1,24 @@
+[Unit]
+Description=ClassroomCast offline classroom broadcast
+After=network-online.target avahi-daemon.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__ROOT__
+Environment=PYTHONUNBUFFERED=1
+ExecStart=__PYTHON__ -m app.server
+Restart=on-failure
+RestartSec=3
+KillMode=control-group
+TimeoutStopSec=15
+# The controller only needs its own project directory and the GPU render node.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=__ROOT__
+
+[Install]
+WantedBy=multi-user.target

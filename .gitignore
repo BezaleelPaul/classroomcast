@@ -1,0 +1,24 @@
+# Runtime state: PIN, secret key, certificates, database, logs, generated config
+var/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+
+# Local overrides
+config/local.toml
+.env
+
+# Media and screenshots (never commit classroom footage)
+*.mkv
+*.mp4
+*.ts
+*.m3u8

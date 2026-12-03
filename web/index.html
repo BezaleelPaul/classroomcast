@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClassroomCast</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> ClassroomCast</div>
+    <div class="spacer"></div>
+    <span class="pill" id="state-pill"><span class="dot"></span> <span id="state-text">checking…</span></span>
+  </header>
+  <main class="wrap">
+    <div class="card" style="margin-bottom:20px">
+      <h1>Offline classroom broadcast</h1>
+      <p class="muted">Screen and camera are composed on this laptop and sent over the local network. No internet, no cloud, no accounts.</p>
+      <div class="row" style="margin-top:14px">
+        <a class="btn" href="/teacher">Teacher portal</a>
+        <a class="btn" href="/dashboard">Dashboard</a>
+        <a class="btn" href="/tv">TV viewer</a>
+      </div>
+    </div>
+    <div class="hero-links">
+      <a href="/teacher">
+        <strong>Teacher portal</strong>
+        <span class="muted">Share your screen, start and stop the class. Opens over HTTPS so the browser allows screen capture.</span>
+      </a>
+      <a href="/tv">
+        <strong>TV viewer</strong>
+        <span class="muted">Put this address on each smart TV. Tries WebRTC first, then falls back to HLS automatically.</span>
+      </a>
+      <a href="/dashboard">
+        <strong>Control dashboard</strong>
+        <span class="muted">Profiles, camera ingest, viewers, diagnostics, logs and recovery controls.</span>
+      </a>
+      <a href="/ca.crt">
+        <strong>Local CA certificate</strong>
+        <span class="muted">Install once on the teacher laptop so HTTPS is trusted without a cloud certificate.</span>
+      </a>
+    </div>
+    <p class="foot">ClassroomCast runs entirely on the classroom laptop. Nothing is uploaded anywhere.</p>
+  </main>
+  <script src="/static/common.js"></script>
+  <script>
+    (async () => {
+      try {
+        const info = await (await fetch("/api/public")).json();
+        const pill = CC.$("#state-pill");
+        const text = CC.$("#state-text");
+        text.textContent = info.state === "live" ? "class live" : "class idle";
+        pill.classList.toggle("live", info.state === "live");
+      } catch { CC.$("#state-text").textContent = "controller starting"; }
+    })();
+  </script>
+</body>
+</html>

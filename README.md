@@ -11,6 +11,14 @@ Android phone and any number of smart TVs on the same private Wi-Fi or hotspot.
 - No internet, no mobile data, no cloud account, no Docker, no database server.
   Nothing is uploaded or recorded by default.
 
+```mermaid
+flowchart LR
+    T["Teacher browser<br/>screen share"] --> C["Classroom laptop<br/>FFmpeg compositor"]
+    P["Android phone<br/>camera + mic"] --> C
+    C -->|"WebRTC first"| TV["Smart TVs"]
+    C -->|"HLS fallback"| TV
+```
+
 > **Validation status.** The full media pipeline, browser publishing, WebRTC
 > playback and HLS playback were run and measured on the development laptop
 > (Ubuntu 26.04, i5-7300U, 8 GB). A real OPPO phone, real Sansui TVs, a
